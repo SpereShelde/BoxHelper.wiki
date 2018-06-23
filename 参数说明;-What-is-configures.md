@@ -7,8 +7,8 @@ config.json 参数说明：
 1. min、max：您希望筛选种子的大小范围，单位是 GB，-1为不限制
 1. path：您的pt客户端的“Autoadd”目录
 1. diskLimit：您预设的磁盘实际占用空间上限，单位是 %，只支持整数，-1为不限制。比如 95，意为实际占用空间达95%后停止工作。
-1. [withEmailNotification分支] email：您预设的邮件通知接收地址，当磁盘实际占用空间达到上限后发送邮件提醒，空 为不通知。
-1. [withEmailNotification分支] sendgridKey：您可以使用自己的 sendgrid API key 来完成发送邮件的工作，空 为使用默认 key。
+1. [withEmailNotification branch] email：您预设的邮件通知接收地址，当磁盘实际占用空间达到上限后发送邮件提醒，空 为不通知。
+1. [withEmailNotification branch] sendgridKey：您可以使用自己的 sendgrid API key 来完成发送邮件的工作，空 为使用默认 key。
 1. cycle：脚本执行周期，单位是分钟。不建议设置过小。
 ---
 
