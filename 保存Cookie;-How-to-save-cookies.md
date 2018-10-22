@@ -1,3 +1,3 @@
-1. 安装 Chrome 插件：[https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg](EditThisCookie)
+1. 安装 Chrome 插件：[EditThisCookie](https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg)
 1. 登陆您的站点，使用插件导出Cookie到粘贴板。
 ![cookie](https://i.loli.net/2018/10/22/5bcdcfefdc247.png)
